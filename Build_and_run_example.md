@@ -23,7 +23,33 @@ Choose to load dts with cortex-m4 support.
 
 > run m4boot
 
-
-On the cortex-m4 debug console, you should see the following output :
+You should see the following output from debug console:
 ![m4_example_helloworld_result.png](images/example/m4_example_helloworld_result.png)
 
+## Example 2: Build and run `rpmsg_lite_str_echo_rtos` example
+
+### Build `rpmsg_lite_str_echo_rtos` application:
+First, ensure you export the environment variable `ARMGCC_DIR` which is pointed to directory of tool chain.  
+
+> cd freertos-tn/boards/${board_name}/multicore_examples/rpmsg_lite_str_echo_rtos/armgcc
+
+> ./build_release.sh
+
+Copy binary file to 1st FAT partition of eMMC:
+
+( Please refer to [Use UMS to Update kernel and resize partition](https://github.com/TechNexion/u-boot-edm/wiki/Use-UMS-to-Update-kernel-and-resize-partition) )
+> cp ./release/rpmsg_lite_str_echo_rtos_imxcm4.bin ${FAT partation}
+
+### Run `rpmsg_lite_str_echo_rtos` example
+
+In u-boot prompt:
+
+Choose to load dts with cortex-m4 support.
+> setenv fdt_file imx8mq-pico-pi-m4.dtb
+
+> setenv m4image rpmsg_lite_str_echo_rtos_imxcm4.bin.bin
+
+> run m4boot
+
+You should see the following output from debug console:
+![m4_example_helloworld_result.png](images/example/m4_example_helloworld_result.png)
