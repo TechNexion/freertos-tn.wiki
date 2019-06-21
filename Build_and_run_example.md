@@ -60,34 +60,34 @@ Choose to load dts with cortex-m4 support.
 You should see the following output from debug console:
 ![m4_example_strecho_result.png](images/example/m4_example_strecho_result.png)
 
-Example 3: Build and run `rpmsg_lite_pingpong_rtos` example
-Build `rpmsg_lite_pingpong_rtos` application:
+## Example 3: Build and run `rpmsg_lite_pingpong_rtos` example
 
-First, ensure you export the environment variable ARMGCC_DIR which is pointed to directory of tool chain.
+### Build `rpmsg_lite_pingpong_rtos` application:
+First, ensure you export the environment variable `ARMGCC_DIR` which is pointed to directory of tool chain.  
 
-    cd freertos-tn/boards/${board_name}/multicore_examples/rpmsg_lite_pingpong_rtos/linux_remote/armgcc
+> cd freertos-tn/boards/${board_name}/multicore_examples/rpmsg_lite_pingpong_rtos/linux_remote/armgcc
 
-    ./build_release.sh
+> ./build_release.sh
 
 Copy binary file to 1st FAT partition of eMMC:
 
-( Please refer to Use UMS to Update kernel and resize partition )
+( Please refer to [Use UMS to Update kernel and resize partition](https://github.com/TechNexion/u-boot-edm/wiki/Use-UMS-to-Update-kernel-and-resize-partition) )
+> cp ./release/rpmsg_lite_pingpong_rtos_linux_remote.bin ${FAT partation}
 
-    cp ./release/rpmsg_lite_pingpong_rtos_linux_remote.bin ${FAT partation}
+### Run `rpmsg_lite_pingpong_rtos` example
 
-Run `rpmsg_lite_pingpong_rtos` example
-In u-boot prompt:
+#### In u-boot prompt:
 
 Choose to load dts with cortex-m4 support.
+> setenv fdt_file imx8mq-pico-pi-m4.dtb
 
-    setenv fdt_file imx8mq-pico-pi-m4.dtb
+> setenv m4image rpmsg_lite_pingpong_rtos_linux_remote.bin
 
-    setenv m4image rpmsg_lite_pingpong_rtos_linux_remote.bin
+> run m4boot
 
-    run m4boot
+#### In Yocto prompt:
 
-In Yocto prompt:
+> modprobe imx_rpmsg_pingpong
 
-    modprobe imx_rpmsg_pingpong
-
-You should see the following output from debug console: m4_example_strecho_result.png
+You should see the following output from debug console:
+![m4_example_strecho_result.png](images/example/m4_example_strecho_result.png)
