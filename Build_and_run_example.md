@@ -49,6 +49,8 @@ Choose to load dts with cortex-m4 support.
 
 > setenv m4image rpmsg_lite_str_echo_rtos_imxcm4.bin
 
+> boot
+
 > run m4boot
 
 #### In Yocto prompt:
@@ -83,6 +85,8 @@ Choose to load dts with cortex-m4 support.
 
 > setenv m4image rpmsg_lite_pingpong_rtos_linux_remote.bin
 
+> boot
+
 > run m4boot
 
 #### In Yocto prompt:
@@ -90,4 +94,4 @@ Choose to load dts with cortex-m4 support.
 > modprobe imx_rpmsg_pingpong
 
 You should see the following output from debug console:
-![m4_example_strecho_result.png](images/example/m4_example_strecho_result.png)
+![m4_example_pingpong_result.png](images/example/m4_example_pingpong_result.png)
