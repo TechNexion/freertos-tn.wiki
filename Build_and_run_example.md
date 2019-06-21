@@ -14,7 +14,7 @@ Copy binary file to 1st FAT partition of eMMC:
 
 ### Run `hello_world` example
 
-In u-boot prompt:
+#### In u-boot prompt:
 
 Choose to load dts with cortex-m4 support.
 > setenv fdt_file imx8mq-pico-pi-m4.dtb
@@ -42,7 +42,7 @@ Copy binary file to 1st FAT partition of eMMC:
 
 ### Run `rpmsg_lite_str_echo_rtos` example
 
-In u-boot prompt:
+#### In u-boot prompt:
 
 Choose to load dts with cortex-m4 support.
 > setenv fdt_file imx8mq-pico-pi-m4.dtb
