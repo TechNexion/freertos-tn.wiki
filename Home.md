@@ -1,3 +1,3 @@
-# TechNexion freertos BSP wiki
+# TechNexion FreeRTOS BSP wiki
 
 ## For i.MX8 (i.MX8MQ/i.MX8MM)
