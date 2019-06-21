@@ -15,14 +15,15 @@ Copy binary file to 1st FAT partition of eMMC:
 ### Run `hello_world` example
 
 In u-boot prompt:
+
+Choose to load dts with cortex-m4 support.
 > setenv fdt_file imx8mq-pico-pi-m4.dtb
 
 > setenv m4image hello_world.bin
-
-> saveenv
 
 > run m4boot
 
 
 On the cortex-m4 debug console, you should see the following output :
-Hello World!
+
+
