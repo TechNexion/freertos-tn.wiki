@@ -7,16 +7,18 @@
 
 Copy binary file to 1st FAT partition of eMMC:
 
+( Please refer to [Use UMS to Update kernel and resize partition](https://github.com/TechNexion/u-boot-edm/wiki/Use-UMS-to-Update-kernel-and-resize-partition) )
 > cp ./release/hello_world.bin ${FAT partation}
 
 ### Run hello_world example
 
 In u-boot prompt:
-> fatload mmc 0:1 0x7e0000 hello_world.bin
+> setenv fdt_file imx8mq-pico-pi-m4.dtb
 
-> dcache flush
+> setenv m4image hello_world.bin
 
-> bootaux 0x7e0000
+> run m4boot
+
 
 On the cortex-m4 debug console, you should see the following output :
 Hello World!
