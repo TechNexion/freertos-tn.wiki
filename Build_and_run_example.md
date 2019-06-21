@@ -25,5 +25,5 @@ Choose to load dts with cortex-m4 support.
 
 
 On the cortex-m4 debug console, you should see the following output :
-
+![m4_example_helloworld_result.png](images/example/m4_example_helloworld_result.png)
 
