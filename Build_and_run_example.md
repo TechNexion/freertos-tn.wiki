@@ -51,5 +51,11 @@ Choose to load dts with cortex-m4 support.
 
 > run m4boot
 
+#### In Yocto prompt:
+
+> modprobe imx_rpmsg_tty
+
+> echo "this is a test" > /dev/ttyRPMSG30
+
 You should see the following output from debug console:
 ![m4_example_helloworld_result.png](images/example/m4_example_helloworld_result.png)
