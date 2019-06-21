@@ -12,12 +12,14 @@ Copy binary file to 1st FAT partition of eMMC:
 ( Please refer to [Use UMS to Update kernel and resize partition](https://github.com/TechNexion/u-boot-edm/wiki/Use-UMS-to-Update-kernel-and-resize-partition) )
 > cp ./release/hello_world.bin ${FAT partation}
 
-### Run hello_world example
+### Run `hello_world` example
 
 In u-boot prompt:
 > setenv fdt_file imx8mq-pico-pi-m4.dtb
 
 > setenv m4image hello_world.bin
+
+> saveenv
 
 > run m4boot
 
