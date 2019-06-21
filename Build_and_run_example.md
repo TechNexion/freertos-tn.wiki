@@ -47,7 +47,7 @@ Copy binary file to 1st FAT partition of eMMC:
 Choose to load dts with cortex-m4 support.
 > setenv fdt_file imx8mq-pico-pi-m4.dtb
 
-> setenv m4image rpmsg_lite_str_echo_rtos_imxcm4.bin.bin
+> setenv m4image rpmsg_lite_str_echo_rtos_imxcm4.bin
 
 > run m4boot
 
