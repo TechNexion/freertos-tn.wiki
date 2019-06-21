@@ -1,6 +1,8 @@
 ## Example 1: Build and run `hello_world` example
 
 ### Build `hello_world` application:
+First, ensure you export the environment variable `ARMGCC_DIR` which is pointed to directory of tool chain.  
+
 > cd freertos-tn/boards/${board_name}/demo_apps/hello_world/armgcc/
 
 > ./build_release.sh
