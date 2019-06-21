@@ -49,9 +49,9 @@ Choose to load dts with cortex-m4 support.
 
 > setenv m4image rpmsg_lite_str_echo_rtos_imxcm4.bin
 
-> boot
-
 > run m4boot
+
+> boot
 
 #### In Yocto prompt:
 
@@ -85,9 +85,9 @@ Choose to load dts with cortex-m4 support.
 
 > setenv m4image rpmsg_lite_pingpong_rtos_linux_remote.bin
 
-> boot
-
 > run m4boot
+
+> boot
 
 #### In Yocto prompt:
 
