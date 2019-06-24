@@ -2,27 +2,26 @@
 
 ### Build `hello_world` application:
 First, ensure you export the environment variable `ARMGCC_DIR` which is pointed to directory of tool chain.  
-
-> cd freertos-tn/boards/${board_name}/demo_apps/hello_world/armgcc/
-
-> ./build_release.sh
-
+```
+cd freertos-tn/boards/${board_name}/demo_apps/hello_world/armgcc/
+/build_release.sh
+```
 Copy binary file to 1st FAT partition of eMMC:
 
 ( Please refer to [Use UMS to Update kernel and resize partition](https://github.com/TechNexion/u-boot-edm/wiki/Use-UMS-to-Update-kernel-and-resize-partition) )
-> cp ./release/hello_world.bin ${FAT partation}
-
+```
+cp ./release/hello_world.bin ${FAT partation}
+```
 ### Run `hello_world` example
 
 #### In u-boot prompt:
 
 Choose to load dts with cortex-m4 support.
-> setenv fdt_file imx8mq-pico-pi-m4.dtb
-
-> setenv m4image hello_world.bin
-
-> run m4boot
-
+```
+setenv fdt_file imx8mq-pico-pi-m4.dtb
+setenv m4image hello_world.bin
+run m4boot
+```
 You should see the following output from debug console:
 ![m4_example_helloworld_result.png](images/example/m4_example_helloworld_result.png)
 
@@ -30,35 +29,33 @@ You should see the following output from debug console:
 
 ### Build `rpmsg_lite_str_echo_rtos` application:
 First, ensure you export the environment variable `ARMGCC_DIR` which is pointed to directory of tool chain.  
-
-> cd freertos-tn/boards/${board_name}/multicore_examples/rpmsg_lite_str_echo_rtos/linux_remote/armgcc
-
-> ./build_release.sh
-
+```
+cd freertos-tn/boards/${board_name}/multicore_examples/rpmsg_lite_str_echo_rtos/linux_remote/armgcc
+./build_release.sh
+```
 Copy binary file to 1st FAT partition of eMMC:
 
 ( Please refer to [Use UMS to Update kernel and resize partition](https://github.com/TechNexion/u-boot-edm/wiki/Use-UMS-to-Update-kernel-and-resize-partition) )
-> cp ./release/rpmsg_lite_str_echo_rtos_imxcm4.bin ${FAT partation}
-
+```
+cp ./release/rpmsg_lite_str_echo_rtos_imxcm4.bin ${FAT partation}
+```
 ### Run `rpmsg_lite_str_echo_rtos` example
 
 #### In u-boot prompt:
 
 Choose to load dts with cortex-m4 support.
-> setenv fdt_file imx8mq-pico-pi-m4.dtb
-
-> setenv m4image rpmsg_lite_str_echo_rtos_imxcm4.bin
-
-> run m4boot
-
-> boot
+```
+setenv fdt_file imx8mq-pico-pi-m4.dtb
+setenv m4image rpmsg_lite_str_echo_rtos_imxcm4.bin
+run m4boot
+boot
+```
 
 #### In Yocto prompt:
-
-> modprobe imx_rpmsg_tty
-
-> echo "this is a test" > /dev/ttyRPMSG30
-
+```
+modprobe imx_rpmsg_tty
+echo "this is a test" > /dev/ttyRPMSG30
+```
 You should see the following output from debug console:
 ![m4_example_strecho_result.png](images/example/m4_example_strecho_result.png)
 
@@ -66,33 +63,31 @@ You should see the following output from debug console:
 
 ### Build `rpmsg_lite_pingpong_rtos` application:
 First, ensure you export the environment variable `ARMGCC_DIR` which is pointed to directory of tool chain.  
-
-> cd freertos-tn/boards/${board_name}/multicore_examples/rpmsg_lite_pingpong_rtos/linux_remote/armgcc
-
-> ./build_release.sh
-
+```
+cd freertos-tn/boards/${board_name}/multicore_examples/rpmsg_lite_pingpong_rtos/linux_remote/armgcc
+./build_release.sh
+```
 Copy binary file to 1st FAT partition of eMMC:
 
 ( Please refer to [Use UMS to Update kernel and resize partition](https://github.com/TechNexion/u-boot-edm/wiki/Use-UMS-to-Update-kernel-and-resize-partition) )
-> cp ./release/rpmsg_lite_pingpong_rtos_linux_remote.bin ${FAT partation}
-
+```
+cp ./release/rpmsg_lite_pingpong_rtos_linux_remote.bin ${FAT partation}
+```
 ### Run `rpmsg_lite_pingpong_rtos` example
 
 #### In u-boot prompt:
 
 Choose to load dts with cortex-m4 support.
-> setenv fdt_file imx8mq-pico-pi-m4.dtb
-
-> setenv m4image rpmsg_lite_pingpong_rtos_linux_remote.bin
-
-> run m4boot
-
-> boot
-
+```
+setenv fdt_file imx8mq-pico-pi-m4.dtb
+setenv m4image rpmsg_lite_pingpong_rtos_linux_remote.bin
+run m4boot
+boot
+```
 #### In Yocto prompt:
-
-> modprobe imx_rpmsg_pingpong
-
+```
+modprobe imx_rpmsg_pingpong
+```
 You should see the following output from debug console:
 ![m4_example_pingpong_result.png](images/example/m4_example_pingpong_result.png)
 
