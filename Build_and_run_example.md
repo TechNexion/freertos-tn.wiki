@@ -97,3 +97,12 @@ You should see the following output from debug console:
 ![m4_example_pingpong_result.png](images/example/m4_example_pingpong_result.png)
 
 ## Troubleshooting:
+Check kernel message to ensure if the RPMSG driver is initialized properly.
+```
+# dmesg
+[    0.428890] imx rpmsg driver is registered.
+[    0.440127] imx8mq-pinctrl 30330000.iomuxc: initialized IMX pinctrl driver
+[    0.454069] MU is ready for cross core communication!
+[    0.458000] virtio_rpmsg_bus virtio0: rpmsg host is online
+``` 
+If there is no information about RPMSG driver, check if you load the correct device tree for M4.
