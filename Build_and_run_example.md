@@ -95,3 +95,5 @@ Choose to load dts with cortex-m4 support.
 
 You should see the following output from debug console:
 ![m4_example_pingpong_result.png](images/example/m4_example_pingpong_result.png)
+
+### Troubleshooting:
