@@ -22,6 +22,12 @@ setenv fdt_file imx8mq-pico-pi-m4.dtb
 setenv m4image hello_world.bin
 run m4boot
 ```
+Choose to load dts with cortex-m7 support.
+```
+setenv fdt_file imx8mp-edm-g-wb-rpmsg.dtb
+setenv m7image hello_world.bin
+run m7boot
+```
 You should see the following output from debug console:
 ![m4_example_helloworld_result.png](images/example/m4_example_helloworld_result.png)
 
@@ -49,6 +55,12 @@ setenv fdt_file imx8mq-pico-pi-m4.dtb
 setenv m4image rpmsg_lite_str_echo_rtos_imxcm4.bin
 run m4boot
 boot
+```
+Choose to load dts with cortex-m7 support.
+```
+setenv fdt_file imx8mp-edm-g-wb-rpmsg.dtb
+setenv m7image rpmsg_lite_str_echo_rtos.bin
+run m7boot
 ```
 
 #### In Yocto prompt:
@@ -84,6 +96,13 @@ setenv m4image rpmsg_lite_pingpong_rtos_linux_remote.bin
 run m4boot
 boot
 ```
+Choose to load dts with cortex-m7 support.
+```
+setenv fdt_file imx8mp-edm-g-wb-rpmsg.dtb
+setenv m7image rpmsg_lite_pingpong_rtos_linux_remote.bin
+run m7boot
+```
+
 #### In Yocto prompt:
 ```
 modprobe imx_rpmsg_pingpong
